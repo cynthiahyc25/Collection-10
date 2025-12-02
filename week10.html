@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A bowl of slightly overcooked instant noodles</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #d7d7d7;
+      font-family: 'Inter', sans-serif;
+      color: #3a3a3a;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding-top: 60px;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 480px;
+      text-align: center;
+    }
+
+    h1 {
+      font-weight: 600;
+      font-size: 2rem;
+      margin-bottom: 6px;
+      color: #2f2f2f;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      opacity: 0.7;
+      margin-bottom: 40px;
+      line-height: 1.5;
+    }
+
+    /* Sad, barely-there steam */
+    .steam span {
+      position: absolute;
+      top: -40px;
+      width: 6px;
+      height: 28px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 50%;
+      filter: blur(2px);
+      animation: drift 5s infinite ease-in-out;
+    }
+
+    .steam span:nth-child(1) { left: 49%; animation-delay: 0s; }
+    .steam span:nth-child(2) { left: 52%; animation-delay: 1.5s; }
+
+    @keyframes drift {
+      0% { transform: translateY(0) scale(1); opacity: .25; }
+      50% { opacity: .45; }
+      100% { transform: translateY(-40px) scale(.8); opacity: 0; }
+    }
+
+    /* Bowl: intentionally plain & muted */
+    .bowl {
+      width: 180px;
+      height: 85px;
+      background: #b3b3b3;
+      margin: 30px auto;
+      border-radius: 0 0 120px 120px;
+      position: relative;
+    }
+
+    .bowl::before {
+      content: "";
+      width: 210px;
+      height: 18px;
+      background: #e6e6e6;
+      position: absolute;
+      top: -8px;
+      left: -15px;
+      border-radius: 50%;
+      opacity: 0.9;
+    }
+
+    section h2 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      margin-top: 40px;
+      color: #2e2e2e;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      padding: 6px 0;
+      font-size: 1rem;
+      cursor: default;
+      opacity: 0.85;
+    }
+
+    li:hover {
+      color: #5c5c5c;
+    }
+
+    li:hover::after {
+      content: " — " attr(data-feel);
+      font-style: italic;
+      opacity: 0.6;
+    }
+
+    iframe {
+      margin-top: 20px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>A bowl of slightly overcooked instant noodles</h1>
+    <p class="subtitle">
+      This week has felt like a bowl of slightly overcooked instant noodles that have been left out for a little too long.
+      Finals are closing in, the sun keeps disappearing earlier each day,  
+      and everything feels a little heavy, a little empty, and a little too quiet.  
+      So here's a recipe for the nothingness — a bowl of instant noodles for the days  
+      when you're too tired to feel anything at all.
+    </p>
+
+    <div class="steam">
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="bowl"></div>
+
+    <section>
+      <h2>Ingredients</h2>
+      <ul>
+        <li data-feel="bare minimum">instant noodles</li>
+        <li data-feel="fading warmth">stale broth powder</li>
+        <li data-feel="emotional exhaustion">overboiled water</li>
+        <li data-feel="nothingness">silence</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Playlist Pairing</h2>
+      <!-- Beach House – “Silver Soul” -->
+      <iframe 
+        src="https://open.spotify.com/embed/track/3Qb6x8FYX9Yx0gtrYg3jYh?utm_source=generator"
+        width="100%" 
+        height="152" 
+        frameBorder="0" 
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </section>
+  </div>
+</body>
+</html>
